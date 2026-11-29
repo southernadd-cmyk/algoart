@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-11-29",
+      "cover": "2026-11-29-G01-oil-burst-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Radiant Systems",
+        "Constructed Forms",
+        "Automatic Marks",
+        "Connected Fields",
+        "Golden Trajectories",
+        "Orbital Studies",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-11-29/cover-8173d2de4bf0f42f51765dc7ef9b85575f73a52eb6a687b2de793407007f7a41.jpg",
+      "mediaCoverBytes": 90687
+    },
+    {
       "date": "2026-11-28",
       "cover": "2026-11-28-G01-marker-geometric-portrait.jpg",
       "coverOrientation": "portrait",
