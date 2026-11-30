@@ -430,7 +430,6 @@ jobs:
     # need not expose outputs, and retries must retain the same date and slot.
     runs-on: ubuntu-latest
     timeout-minutes: 3
-    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.slot != '3') }}
     outputs:
       should_run: ${{ steps.gate.outputs.should_run }}
       date: ${{ steps.gate.outputs.date }}
