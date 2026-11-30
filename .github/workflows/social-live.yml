@@ -26,7 +26,8 @@ concurrency:
 
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main'
+    # Emergency fail-closed pause: release receipt storage is full.
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     # Only the explicitly armed R2-only rollout receives scoped test-bucket credentials.
     environment: ${{ github.ref == 'refs/heads/main' && '2026-11-15' != '' && 'archive-media-test' || '' }}
@@ -423,6 +424,8 @@ jobs:
           echo "- Pinterest already complete before run: ${{ steps.state.outputs.pinterest_done }}" >> "$GITHUB_STEP_SUMMARY"
 
   portrait-plan:
+    # All dependent publishing and recovery jobs require this plan.
+    if: ${{ false }}
     # Resolve once in an independent successful job: failed reusable workflows
     # need not expose outputs, and retries must retain the same date and slot.
     runs-on: ubuntu-latest
