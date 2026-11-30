@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-11-30",
+      "cover": "2026-11-30-G01-watercolor-network-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Connected Fields",
+        "Constructed Forms",
+        "Orbital Studies",
+        "Golden Trajectories",
+        "Radiant Systems",
+        "Automatic Marks",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-11-30/cover-77bb5bcb016997c3807d6d864762289f98fdc8fb8d287ea524bc6b609f533513.jpg",
+      "mediaCoverBytes": 83808
+    },
+    {
       "date": "2026-11-29",
       "cover": "2026-11-29-G01-oil-burst-portrait.jpg",
       "coverOrientation": "portrait",
