@@ -13,6 +13,11 @@ on:
 permissions:
   contents: write
 
+# Serialize all attempts for the same edition and orientation, including recovery.
+concurrency:
+  group: confluence-social-${{ inputs.date }}-${{ inputs.slot }}
+  cancel-in-progress: false
+
 jobs:
   post:
     if: ${{ inputs.slot == '0' || inputs.slot == '2' }}
@@ -87,20 +92,43 @@ jobs:
           print('CONFLUENCE_ART_ONLY_MODE',day,active)
           PY
 
-      - name: Find monthly media release and completion markers
+      - name: Find daily media release and publication locks
         id: markers
         shell: bash
         run: |
-          RELEASE_TAG="algoart-social-$(date -u +%Y-%m)"
+          set -euo pipefail
+          # Never replay pre-cutover editions whose old receipts may have been lost.
+          if [[ "$SOCIAL_DATE" < "2026-11-30" ]]; then
+            echo "::error::Historical Confluence publishing requires manual reconciliation."
+            exit 1
+          fi
+          RELEASE_TAG="algoart-confluence-$SOCIAL_DATE"
           echo "RELEASE_TAG=$RELEASE_TAG" >> "$GITHUB_ENV"
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
             gh release create "$RELEASE_TAG" --title "PROPORTION PIECE social media" --notes "Media hosting for scheduled PROPORTION PIECE publications."
+          fi
+          # Reconcile today's already-published portrait using the confirmed
+          # external IDs from run 46386612770, before the 15:00 recovery.
+          if [[ "$SOCIAL_DATE" == "2026-11-30" && "${{ steps.select.outputs.orientation }}" == portrait ]]; then
+            for RECEIPT in 'instagram 18137537533747772' 'threads 18131478131316037' 'bluesky at://did:plc:qnz5zsmgv2uq2md2khowbwli/app.bsky.feed.post/3n3jfo4exk52e'; do
+              read -r PLATFORM POST_ID <<< "$RECEIPT"
+              MARKER="done-$SOCIAL_DATE-confluence-portrait-$PLATFORM.txt"
+              if ! gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | grep -Fx "$MARKER" >/dev/null; then
+                printf 'Verified external post %s from run 46386612770\n' "$POST_ID" > "/tmp/$MARKER"
+                gh release upload "$RELEASE_TAG" "/tmp/$MARKER"
+              fi
+            done
           fi
           ASSETS="$(gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name')"
           NEEDS_POST=false
           for PLATFORM in instagram threads bluesky pinterest; do
             MARKER="done-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-$PLATFORM.txt"
+            CLAIM="claimed-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-$PLATFORM.txt"
             if grep -Fxq "$MARKER" <<< "$ASSETS"; then
+              DONE=true
+            elif grep -Fxq "$CLAIM" <<< "$ASSETS"; then
+              # An uncertain API outcome is never automatically retried.
+              echo "::warning::Confluence $PLATFORM previously attempted; reconcile manually if completion is missing."
               DONE=true
             else
               DONE=false
@@ -122,7 +150,7 @@ jobs:
         if: steps.markers.outputs.needs_post == 'true'
         run: python3 automation/prepare-confluence-media.py "${{ steps.select.outputs.image_path }}" "$SOCIAL_DATE" "${{ steps.select.outputs.orientation }}"
 
-      - name: Host verified artwork on existing monthly release
+      - name: Host verified artwork on daily release
         id: host
         if: steps.markers.outputs.needs_post == 'true'
         shell: bash
@@ -167,7 +195,7 @@ jobs:
 
       - name: Publish Confluence to Instagram
         id: instagram
-        if: ${{ steps.markers.outputs.instagram_done != 'true' }}
+        if: ${{ steps.markers.outcome == 'success' && steps.host.outcome == 'success' && steps.markers.outputs.instagram_done != 'true' }}
         continue-on-error: true
         env:
           LIVE_PUBLISHING: 'true'
@@ -179,10 +207,15 @@ jobs:
         run: |
           export CAPTION="$(printf %s "$CAPTION_B64" | base64 --decode)"
           export ALT_TEXT="$(printf %s "$ALT_TEXT_B64" | base64 --decode)"
+          # Acquire a durable claim BEFORE any external publishing request.
+          # No clobber: an existing claim must prevent a second request.
+          CLAIM="claimed-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-instagram.txt"
+          printf 'Publication attempted by run %s\n' "$GITHUB_RUN_ID" > "/tmp/$CLAIM"
+          gh release upload "$RELEASE_TAG" "/tmp/$CLAIM" || exit 1
           node automation/publish-instagram.mjs
 
       - name: Record Confluence Instagram completion
-        if: ${{ steps.instagram.outcome == 'success' && steps.markers.outputs.instagram_done != 'true' }}
+        if: ${{ always() && steps.instagram.outcome == 'success' && steps.markers.outputs.instagram_done != 'true' }}
         run: |
           FILE="done-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-instagram.txt"
           printf 'Published Confluence %s on Instagram\n' "${{ steps.select.outputs.study_id }}" > "/tmp/$FILE"
@@ -190,7 +223,7 @@ jobs:
 
       - name: Publish Confluence to Threads
         id: threads
-        if: ${{ always() && steps.host.outcome == 'success' && steps.markers.outputs.threads_done != 'true' }}
+        if: ${{ always() && steps.markers.outcome == 'success' && steps.host.outcome == 'success' && steps.markers.outputs.threads_done != 'true' }}
         continue-on-error: true
         env:
           LIVE_PUBLISHING: 'true'
@@ -202,10 +235,15 @@ jobs:
         run: |
           export CAPTION="$(printf %s "$CAPTION_B64" | base64 --decode)"
           export ALT_TEXT="$(printf %s "$ALT_TEXT_B64" | base64 --decode)"
+          # Acquire a durable claim BEFORE any external publishing request.
+          # No clobber: an existing claim must prevent a second request.
+          CLAIM="claimed-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-threads.txt"
+          printf 'Publication attempted by run %s\n' "$GITHUB_RUN_ID" > "/tmp/$CLAIM"
+          gh release upload "$RELEASE_TAG" "/tmp/$CLAIM" || exit 1
           node automation/publish-threads.mjs
 
       - name: Record Confluence Threads completion
-        if: ${{ steps.threads.outcome == 'success' && steps.markers.outputs.threads_done != 'true' }}
+        if: ${{ always() && steps.threads.outcome == 'success' && steps.markers.outputs.threads_done != 'true' }}
         run: |
           FILE="done-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-threads.txt"
           printf 'Published Confluence %s on Threads\n' "${{ steps.select.outputs.study_id }}" > "/tmp/$FILE"
@@ -213,7 +251,7 @@ jobs:
 
       - name: Publish Confluence to Bluesky
         id: bluesky
-        if: ${{ always() && steps.host.outcome == 'success' && env.BLUESKY_APP_PASSWORD != '' && steps.markers.outputs.bluesky_done != 'true' }}
+        if: ${{ always() && steps.markers.outcome == 'success' && steps.host.outcome == 'success' && env.BLUESKY_APP_PASSWORD != '' && steps.markers.outputs.bluesky_done != 'true' }}
         continue-on-error: true
         env:
           MEDIA_URL: ${{ steps.host.outputs.bluesky }}
@@ -222,10 +260,15 @@ jobs:
         run: |
           export CAPTION="$(printf %s "$CAPTION_B64" | base64 --decode)"
           export ALT_TEXT="$(printf %s "$ALT_TEXT_B64" | base64 --decode)"
+          # Acquire a durable claim BEFORE any external publishing request.
+          # No clobber: an existing claim must prevent a second request.
+          CLAIM="claimed-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-bluesky.txt"
+          printf 'Publication attempted by run %s\n' "$GITHUB_RUN_ID" > "/tmp/$CLAIM"
+          gh release upload "$RELEASE_TAG" "/tmp/$CLAIM" || exit 1
           node automation/publish-bluesky.mjs
 
       - name: Record Confluence Bluesky completion
-        if: ${{ steps.bluesky.outcome == 'success' && steps.markers.outputs.bluesky_done != 'true' }}
+        if: ${{ always() && steps.bluesky.outcome == 'success' && steps.markers.outputs.bluesky_done != 'true' }}
         run: |
           FILE="done-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-bluesky.txt"
           printf 'Published Confluence %s on Bluesky\n' "${{ steps.select.outputs.study_id }}" > "/tmp/$FILE"
@@ -233,7 +276,7 @@ jobs:
 
       - name: Publish Confluence to Pinterest when enabled
         id: pinterest
-        if: ${{ always() && steps.host.outcome == 'success' && vars.PINTEREST_ENABLED == 'true' && steps.markers.outputs.pinterest_done != 'true' }}
+        if: ${{ always() && steps.markers.outcome == 'success' && steps.host.outcome == 'success' && vars.PINTEREST_ENABLED == 'true' && steps.markers.outputs.pinterest_done != 'true' }}
         continue-on-error: true
         env:
           LIVE_PUBLISHING: 'true'
@@ -248,17 +291,22 @@ jobs:
           export PINTEREST_TITLE="$(printf %s "$TITLE_B64" | base64 --decode)"
           export PINTEREST_DESCRIPTION="$(printf %s "$DESC_B64" | base64 --decode)"
           export ALT_TEXT="$(printf %s "$ALT_TEXT_B64" | base64 --decode)"
+          # Acquire a durable claim BEFORE any external publishing request.
+          # No clobber: an existing claim must prevent a second request.
+          CLAIM="claimed-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-pinterest.txt"
+          printf 'Publication attempted by run %s\n' "$GITHUB_RUN_ID" > "/tmp/$CLAIM"
+          gh release upload "$RELEASE_TAG" "/tmp/$CLAIM" || exit 1
           node automation/publish-pinterest.mjs
 
       - name: Record Confluence Pinterest completion
-        if: ${{ steps.pinterest.outcome == 'success' && steps.markers.outputs.pinterest_done != 'true' }}
+        if: ${{ always() && steps.pinterest.outcome == 'success' && steps.markers.outputs.pinterest_done != 'true' }}
         run: |
           FILE="done-$SOCIAL_DATE-confluence-${{ steps.select.outputs.orientation }}-pinterest.txt"
           printf 'Published Confluence %s on Pinterest\n' "${{ steps.select.outputs.study_id }}" > "/tmp/$FILE"
           gh release upload "$RELEASE_TAG" "/tmp/$FILE" --clobber
 
       - name: Verify every configured destination was published or previously completed
-        if: ${{ always() && steps.select.outcome == 'success' }}
+        if: ${{ always() && steps.markers.outcome == 'success' && steps.select.outcome == 'success' }}
         shell: bash
         run: |
           set -euo pipefail
