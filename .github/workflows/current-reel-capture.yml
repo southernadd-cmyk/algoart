@@ -1,0 +1,30 @@
+name: Capture current gallery reel source
+on:
+  push:
+    branches: [codex/current-gallery-reel]
+    paths:
+      - '.github/workflows/current-reel-capture.yml'
+      - 'scripts/capture-current-reel.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Capture current deployed Three.js tower
+        run: node scripts/capture-current-reel.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: current-gallery-reel-source
+          path: reel-capture/
+          if-no-files-found: warn
