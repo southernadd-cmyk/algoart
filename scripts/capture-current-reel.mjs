@@ -88,25 +88,35 @@ try {
   await capture('current-gallery-floor',()=>window.__phiEditorialCapture.painting());
   await page.evaluate(()=>window.__phiEditorialCapture.resume());
   await page.waitForFunction(()=>window.__sculptureSplats?.().active>0,null,{timeout:120000});
-  await capture('current-splat-sculpture',()=>{
+  const sculptureView=({dx,dz})=>{
     const {scene,camera,THREE}=window.__PP_EXPORT_SCENE__;
     const bodies=[];scene.traverse(o=>{
       if(o.userData?.sculptureRepresentation==='splats'&&o.visible){
-        bodies.push(o);
+        const position=o.getWorldPosition(new THREE.Vector3());
+        bodies.push({object:o,position});
       }
     });
-    if(!bodies.length)throw Error('No splat sculpture on the current floor');
-    const body=bodies[0],centre=body.getWorldPosition(new THREE.Vector3());
+    const floor=window.__phiLiftState?.floor;
+    const floorY=floor*6.2;
+    const current=bodies.filter(b=>Math.abs(b.position.y-floorY)<8);
+    if(!current.length)throw Error('No splat sculpture on the current floor: '+
+      JSON.stringify({floor,floorY,positions:bodies.map(b=>b.position.toArray()),
+        splats:window.__sculptureSplats()}));
+    const {object:body,position:centre}=current[0];
     const view=camera.clone();view.fov=55;view.near=.05;view.far=120;
     view.aspect=1440/900;view.updateProjectionMatrix();
-    view.position.copy(centre).add(new THREE.Vector3(2.8,1.4,3.4));
+    view.position.copy(centre).add(new THREE.Vector3(dx,1.3,dz));
     view.lookAt(centre.x,centre.y+.9,centre.z);
     const renderer=window.__reelRenderer;
     renderer.setAnimationLoop(null);renderer.render(scene,view);
     return {representation:body.userData.sculptureRepresentation,
-      position:centre.toArray(),active:window.__sculptureSplats().active};
-  });
-  if(manifest.shots.length!==9)throw Error('Expected nine current 3D captures');
+      position:centre.toArray(),floor,active:window.__sculptureSplats().active,
+      candidates:current.map(b=>b.position.toArray())};
+  };
+  for(const [name,dx,dz] of [
+    ['east',3.2,0],['south',0,3.2],['west',-3.2,0],['north',0,-3.2]
+  ])await capture('current-splat-sculpture-'+name,sculptureView,{dx,dz});
+  if(manifest.shots.length!==12)throw Error('Expected twelve current 3D captures');
 }finally{
   await writeFile(`${out}/manifest.json`,JSON.stringify(manifest,null,2)+'\n');
   await page.close().catch(()=>{});
