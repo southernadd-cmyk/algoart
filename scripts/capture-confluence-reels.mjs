@@ -78,7 +78,8 @@ try{
       if(count!==turn||shot.width!==1000||shot.height!==1400)
         throw Error(`Invalid turn ${turn} in ${piece.id}: ${JSON.stringify(shot).slice(0,160)}`);
       const buf=Buffer.from(shot.jpeg,'base64');
-      if(buf.length<14000)throw Error('Empty canvas frame at turn '+turn);
+      // Blank paper and early sparse marks compress far below a finished JPEG.
+      if(buf.length<2000)throw Error('Invalid canvas frame at turn '+turn);
       const file=`frame-${String(turn).padStart(2,'0')}.jpg`;
       await writeFile(`${out}/${file}`,buf);
       item.frames.push({turn,file,bytes:buf.length,
