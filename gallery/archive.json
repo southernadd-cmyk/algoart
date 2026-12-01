@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-01",
+      "cover": "2026-12-01-G01-watercolour-organic-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Golden Trajectories",
+        "Automatic Marks",
+        "Orbital Studies",
+        "Connected Fields",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-01/cover-44010814a248794cac6ddbe890fb871dfac7cf23727b05d95ef978803b78b8b0.jpg",
+      "mediaCoverBytes": 91063
+    },
+    {
       "date": "2026-11-30",
       "cover": "2026-11-30-G01-watercolor-network-portrait.jpg",
       "coverOrientation": "portrait",
