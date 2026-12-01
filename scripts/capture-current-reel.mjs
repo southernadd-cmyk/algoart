@@ -64,13 +64,13 @@ try {
     view.aspect=1440/900;view.updateProjectionMatrix();
     if(full){
       view.position.set(285,200,-385);view.lookAt(0,180,0);
-      scene.fog.near=500;scene.fog.far=800;
+      if(scene.fog){scene.fog.near=500;scene.fog.far=800;}
     }else{
       view.position.set(95,height+8,-145);view.lookAt(0,height,0);
     }
     renderer.setAnimationLoop(null);renderer.render(scene,view);
     return {height,full,floors:window.__phiTowerExterior?.otherFloors+1,
-      fog:[scene.fog.near,scene.fog.far]};
+      fog:scene.fog?[scene.fog.near,scene.fog.far]:null};
   };
   await capture('current-full-height',towerView,{height:180,full:true});
   await capture('current-upper-tower',towerView,{height:310,full:false});
@@ -112,5 +112,3 @@ try {
   await page.close().catch(()=>{});
   await browser.close();
 }
-
-// Verified December source capture for the replacement reel.
