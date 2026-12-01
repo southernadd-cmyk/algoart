@@ -19,7 +19,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - name: Capture current deployed Three.js tower
         run: node scripts/capture-current-reel.mjs
       - uses: actions/upload-artifact@v4

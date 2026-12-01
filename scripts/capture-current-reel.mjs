@@ -4,7 +4,7 @@ import {chromium} from 'playwright';
 import {mkdir,writeFile} from 'node:fs/promises';
 
 const out='reel-capture';
-const url='https://southernadd-cmyk.github.io/algoart/gallery/visit/?debug=1';
+const url='https://southernadd-cmyk.github.io/algoart/gallery/visit/?debug=1&svg-export=1';
 await mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,args:[
   '--no-sandbox','--enable-webgl','--use-angle=swiftshader',
@@ -31,8 +31,8 @@ try {
   await page.waitForTimeout(1500);
   // Preserve all world geometry, artwork and lighting; only remove toolbar chrome.
   await page.addStyleTag({content:'body > *:not(#world){visibility:hidden!important} #world{visibility:visible!important}'});
-  const capture=async(label,method)=>{
-    const result=await page.evaluate(method);
+  const capture=async(label,method,arg)=>{
+    const result=await page.evaluate(method,arg);
     await page.waitForTimeout(600);
     const path=`${out}/${label}.jpg`;
     const image=await page.screenshot({path,type:'jpeg',quality:92,timeout:90000});
@@ -41,6 +41,39 @@ try {
     console.log(`CAPTURE ${label}: ${image.length} bytes`);
   };
   await capture('current-tower',()=>window.__phiReceptionPreview.overview());
+  // The built-in overview is fixed at the lower part of the tower. Its November
+  // screenshot looks almost identical, despite 28 new floors. Make current
+  // documentary cameras from the running scene, preserving actual geometry.
+  await page.evaluate(()=>window.__phiReceptionPreview.resume());
+  await page.evaluate(()=>{
+    const {scene}=window.__PP_EXPORT_SCENE__;
+    scene.traverse(object=>{
+      if(!object.isMesh||!object.visible)return;
+      const previous=object.onBeforeRender;
+      object.onBeforeRender=function(...args){
+        window.__reelRenderer=args[0];object.onBeforeRender=previous;
+        if(previous)previous.apply(this,args);
+      };
+    });
+  });
+  await page.waitForFunction(()=>!!window.__reelRenderer,null,{timeout:15000});
+  const towerView=({height,full})=>{
+    const {scene,camera}=window.__PP_EXPORT_SCENE__;
+    const renderer=window.__reelRenderer;
+    const view=camera.clone();view.fov=full?52:55;view.near=.1;view.far=800;
+    view.aspect=1440/900;view.updateProjectionMatrix();
+    if(full){
+      view.position.set(285,200,-385);view.lookAt(0,180,0);
+      scene.fog.near=500;scene.fog.far=800;
+    }else{
+      view.position.set(95,height+8,-145);view.lookAt(0,height,0);
+    }
+    renderer.setAnimationLoop(null);renderer.render(scene,view);
+    return {height,full,floors:window.__phiTowerExterior?.otherFloors+1,
+      fog:[scene.fog.near,scene.fog.far]};
+  };
+  await capture('current-full-height',towerView,{height:180,full:true});
+  await capture('current-upper-tower',towerView,{height:310,full:false});
   await capture('current-square',()=>window.__phiSquareGraffiti.preview());
   await capture('current-reception',()=>window.__phiReceptionPreview.show('desk'));
   await capture('current-hologram',()=>window.__phiReceptionPreview.hologram());
@@ -53,7 +86,27 @@ try {
     return x?.date==='2026-12-01'&&x.paintings>0&&x.paintingsLoaded===x.paintings;
   },null,{timeout:180000});
   await capture('current-gallery-floor',()=>window.__phiEditorialCapture.painting());
-  if(manifest.shots.length!==6)throw Error('Expected six current 3D captures');
+  await page.evaluate(()=>window.__phiEditorialCapture.resume());
+  await page.waitForFunction(()=>window.__sculptureSplats?.().active>0,null,{timeout:120000});
+  await capture('current-splat-sculpture',()=>{
+    const {scene,camera,THREE}=window.__PP_EXPORT_SCENE__;
+    const bodies=[];scene.traverse(o=>{
+      if(o.userData?.sculptureRepresentation==='splats'&&o.visible){
+        bodies.push(o);
+      }
+    });
+    if(!bodies.length)throw Error('No splat sculpture on the current floor');
+    const body=bodies[0],centre=body.getWorldPosition(new THREE.Vector3());
+    const view=camera.clone();view.fov=55;view.near=.05;view.far=120;
+    view.aspect=1440/900;view.updateProjectionMatrix();
+    view.position.copy(centre).add(new THREE.Vector3(2.8,1.4,3.4));
+    view.lookAt(centre.x,centre.y+.9,centre.z);
+    const renderer=window.__reelRenderer;
+    renderer.setAnimationLoop(null);renderer.render(scene,view);
+    return {representation:body.userData.sculptureRepresentation,
+      position:centre.toArray(),active:window.__sculptureSplats().active};
+  });
+  if(manifest.shots.length!==9)throw Error('Expected nine current 3D captures');
 }finally{
   await writeFile(`${out}/manifest.json`,JSON.stringify(manifest,null,2)+'\n');
   await page.close().catch(()=>{});
