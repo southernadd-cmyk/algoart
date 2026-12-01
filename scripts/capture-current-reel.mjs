@@ -112,3 +112,5 @@ try {
   await page.close().catch(()=>{});
   await browser.close();
 }
+
+// Verified December source capture for the replacement reel.
