@@ -4,7 +4,7 @@ import {chromium} from 'playwright';
 import {mkdir,writeFile} from 'node:fs/promises';
 
 const out='reel-capture';
-const url='https://southernadd-cmyk.github.io/algoart/gallery/visit/?debug=1&sculptures=mesh';
+const url='https://southernadd-cmyk.github.io/algoart/gallery/visit/?debug=1';
 await mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,args:[
   '--no-sandbox','--enable-webgl','--use-angle=swiftshader',
@@ -20,6 +20,9 @@ try {
     !!window.__galleryStartupError,null,{timeout:210000});
   const error=await page.evaluate(()=>window.__galleryStartupError||'');
   if(error)throw Error('Gallery failed to start: '+error);
+  const mode=await page.evaluate(()=>window.__ppSculptureMode);
+  if(mode!=='splats'||page.url().includes('sculptures=mesh'))
+    throw Error('Current splat gallery did not load; mode='+mode+' URL='+page.url());
   await page.locator('#enter').click();
   await page.waitForFunction(()=>document.querySelector('#welcome')?.hidden &&
     window.__phiFullEngine?.roomCount>0 &&
