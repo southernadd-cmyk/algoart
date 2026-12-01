@@ -1,0 +1,31 @@
+name: Capture three Confluence drawing replays
+on:
+  push:
+    branches: [codex/current-gallery-reel]
+    paths:
+      - '.github/workflows/confluence-reel-capture.yml'
+      - 'scripts/capture-confluence-reels.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install chromium
+      - name: Capture published Confluence replays
+        run: node scripts/capture-confluence-reels.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: confluence-drawing-replays
+          path: confluence-replay/
+          if-no-files-found: warn
+          compression-level: 0
