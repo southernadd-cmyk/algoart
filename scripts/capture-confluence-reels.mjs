@@ -26,7 +26,7 @@ try{
     await mkdir(out,{recursive:true});
     await page.goto(`${BASE}/gallery/${piece.date}/`,{
       waitUntil:'domcontentloaded',timeout:90000});
-    const card=page.locator(`article#${piece.id}[data-material="confluence"]`);
+    const card=page.locator(`article[id="${piece.id}"][data-material="confluence"]`);
     await card.waitFor({timeout:45000});
     const orientation=await card.getAttribute('data-orientation');
     if(orientation!=='portrait')throw Error(`${piece.id} is not a portrait`);
