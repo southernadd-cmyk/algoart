@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sizes": {
+    "desktop": 1100,
+    "mobile": 640
+  },
+  "images": {
+    "2026-12-03-G01-watercolour-organic-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G01/desktop-5d6862473484662c1e27c4fc0c5042d3acb7be44befdd542fb66cc771c6dfb08.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G01/mobile-eea4952a7f40d013014c3f5a078debf030d8ab83a8c82ae821fc51b857060a83.webp"
+    },
+    "2026-12-03-G02-watercolour-spiral-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G02/desktop-2e2be93cb164fcbfde841a6596f172c754ee2b280dc7f285f15c2f4511c3d154.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G02/mobile-e336595db2d7885d88f3078f66e4f081e7bb5c4e5326ba28dc78535b7aa0198a.webp"
+    },
+    "2026-12-03-G03-oil-network-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G03/desktop-b8667f334fea6db635619270db2cf86bbe5e3b86d35ce58936c2f8651560cb30.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G03/mobile-fe0ab6fef5e247f038d639e4237055b329c601ac2923c07c40cb2f353f7ba4a2.webp"
+    },
+    "2026-12-03-G04-watercolour-field-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G04/desktop-83e20364a9072c9787793f8c55932da0c868be4e37164321cfae6809f7625032.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G04/mobile-f36275c35aac294a022a5d6d4c5f5e2d29605ec7d7534fcf23196060dc3d9173.webp"
+    },
+    "2026-12-03-G05-watercolour-network-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G05/desktop-53ff3ad4f31fba2fa3c7e80e34c0830b358ed7071fd5510dc4ee3d5b4e7e31bb.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G05/mobile-6c9ca8e3d80378bad49e74546f4dc2d92fdc011ff9ce3fa9814c5b213eef3696.webp"
+    },
+    "2026-12-03-G06-oil-field-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G06/desktop-08c827f85a186a3651180b47027425b706224aee153746bdb2a83b5bcca69273.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G06/mobile-1603a0202766dd4a16f27e42b5192c5a0ff9b94f097523376bfc9695872a7721.webp"
+    },
+    "2026-12-03-G07-watercolor-rects-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G07/desktop-045c408ad3332c8630c4260de453cd7a2280645d482045bd4e569e93fabe3735.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G07/mobile-d760b2e266f773a5d52d7e0788d3412ea3ac50a8666cd2b79703b246329f44d9.webp"
+    },
+    "2026-12-03-G08-oil-field-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G08/desktop-c99c5dd6965e433845fb88e8b2d78f7575964ae63e9ef279a80512aea9c83aab.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G08/mobile-508c6c371397278f82961f86786fdf88c6e71161e73912cc0ddbb5bf47d66ae8.webp"
+    },
+    "2026-12-03-G09-action-burst-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G09/desktop-2358bf3699f17ebebef5c275e3b85b62860e5a057acb757a4d208a1e45f37eff.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G09/mobile-e828c50cbf6e8f0c54f594612e6769d971f77d767bd2efa0d42290c76b26b153.webp"
+    },
+    "2026-12-03-G10-watercolour-organic-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G10/desktop-1013b4eb50844662d358f52847ab922c55796f579f235a782d1fe411161a8462.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G10/mobile-0946d0feda147994a0adcf6d82c5788c4b6b6e0895150193749f00abde09e21e.webp"
+    },
+    "2026-12-03-G11-watercolor-geometric-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G11/desktop-48ec0389986492aa63f75165ed9530d2be65aed3d75bc3387846bc9d53eacbfb.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G11/mobile-62d54709e0ed590745bc1e2e1296192d429eba9d66a513c1cb90b9137a345b52.webp"
+    },
+    "2026-12-03-G12-action-spiral-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G12/desktop-02433b15a1920d086919ca55349e27cc8b3ed59bf6076bb84639b98c76c2dd61.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-G12/mobile-faf0a1fb8a22ac3076947df42e60d314fae3b2864882205f6888e0c91dd98825.webp"
+    },
+    "2026-12-03-C01-portrait.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-C01/desktop-3f370ef79845edc51097e2987d984eea4b6d51a20c76548dc2b1df46bbedc601.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-C01/mobile-8f861c5850712dcdcce0eed7f675f57656ad98a6fe3a76d90cc694a0ea4d73da.webp"
+    },
+    "2026-12-03-C02-landscape.jpg": {
+      "desktop": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-C02/desktop-46542376b9265b881cdacc9a9a117f1626091a4bf452ae83763012d7b645e041.webp",
+      "mobile": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/2026-12-03-C02/mobile-a126d703820aa8e266f15dcc73384d6d7baa2fec3ff4353f0648dda4852d3423.webp"
+    }
+  }
+}

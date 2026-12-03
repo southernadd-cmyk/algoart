@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-03",
+      "cover": "2026-12-03-G01-watercolour-organic-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Golden Trajectories",
+        "Orbital Studies",
+        "Connected Fields",
+        "Recursive Divisions",
+        "Constructed Forms",
+        "Radiant Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-03/cover-b7d15f051c4612589a4e50a18a38f0e3d85e0af2693e698b4b6bc54ecec0aff6.jpg",
+      "mediaCoverBytes": 90026
+    },
+    {
       "date": "2026-12-02",
       "cover": "2026-12-02-G01-watercolor-spiral-portrait.jpg",
       "coverOrientation": "portrait",
