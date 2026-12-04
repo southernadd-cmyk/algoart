@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-04",
+      "cover": "2026-12-04-G01-marker-spiral-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Golden Trajectories",
+        "Recursive Divisions",
+        "Constructed Forms",
+        "Radiant Systems",
+        "Connected Fields",
+        "Growth Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-04/cover-90bf547cc28331e38796a64135047f3e65c06b879ae23ee40e74d3d052c2d087.jpg",
+      "mediaCoverBytes": 86413
+    },
+    {
       "date": "2026-12-03",
       "cover": "2026-12-03-G01-watercolour-organic-portrait.jpg",
       "coverOrientation": "portrait",
