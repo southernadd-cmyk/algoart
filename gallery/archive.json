@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-05",
+      "cover": "2026-12-05-G01-action-geometric-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Recursive Divisions",
+        "Growth Systems",
+        "Connected Fields",
+        "Radiant Systems",
+        "Golden Trajectories",
+        "Automatic Marks",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-05/cover-94ec581f5458ab8c4b38803a0e123197aea678d906cb927e5d9c1ca0fc4788eb.jpg",
+      "mediaCoverBytes": 111913
+    },
+    {
       "date": "2026-12-04",
       "cover": "2026-12-04-G01-marker-spiral-portrait.jpg",
       "coverOrientation": "portrait",
