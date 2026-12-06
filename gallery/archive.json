@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-06",
+      "cover": "2026-12-06-G01-watercolor-spiral-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Orbital Studies",
+        "Radiant Systems",
+        "Growth Systems",
+        "Connected Fields",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-06/cover-d1b8f733d2f4ab27cc462b050e14b6c7430b868a527bb9278b5340a2950bb419.jpg",
+      "mediaCoverBytes": 84564
+    },
+    {
       "date": "2026-12-05",
       "cover": "2026-12-05-G01-action-geometric-landscape.jpg",
       "coverOrientation": "landscape",
