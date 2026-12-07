@@ -25,6 +25,16 @@ const toMinutes = text => {
   return h * 60 + m;
 };
 
+// Every live publisher (social-live.yml and its reusable jobs) keeps its
+// claimed-/done- markers in one release per London day since 2026-12-01.
+export function socialReleaseTag(date) {
+  return `algoart-social-${date}`;
+}
+
+// Any done marker means the slot ran after the edition was live, so this
+// late-gallery catch-up stands down. It deliberately does not retry a slot
+// where only some platforms failed: those leave claimed- markers that block a
+// blind replay and must be reconciled per platform instead.
 export function slotHasMarker(assetNames, date, slot) {
   const prefix = `done-${date}-`;
   return assetNames.some(name => name.startsWith(prefix) && name.includes(`slot${slot}-`));
@@ -54,10 +64,10 @@ async function main() {
   const socialActive = runs.some(run => ACTIVE.has(run.status));
   let assetNames = [];
   try {
-    const tag = 'algoart-social-' + date.slice(0, 7);
+    const tag = socialReleaseTag(date);
     assetNames = JSON.parse(gh(['release', 'view', tag, '--json', 'assets'])).assets.map(a => a.name);
   } catch {
-    // No monthly release yet means no slot has completed this month.
+    // No daily release yet means no slot has published anything today.
   }
   const decision = chooseCatchUp({date, now, assetNames, socialActive});
   if (decision.skip) {
