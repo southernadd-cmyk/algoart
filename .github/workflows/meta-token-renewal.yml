@@ -1,0 +1,82 @@
+name: Meta token health and renewal
+
+# Daily: check that the Instagram and Threads tokens still work, and renew each
+# one about 15 days after it was issued (Meta tokens last 60 days and cannot be
+# refreshed once expired). Any problem opens a GitHub issue and fails the run.
+# Setup and recovery: docs/meta-token-renewal.md
+on:
+  schedule:
+    - cron: '17 3 * * *'   # 03:17 UTC, well away from the 09:00/15:00/20:30 London slots
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: meta-token-renewal
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_REPO: ${{ github.repository }}
+      EXPECTED_IG_USERNAME: artalgorithm
+      EXPECTED_THREADS_USERNAME: artalgorithm
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instagram token
+        id: instagram
+        continue-on-error: true
+        env:
+          META_TOKEN_ERROR_FILE: ${{ runner.temp }}/meta-token-errors.md
+          META_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          # Fine-grained token limited to this repository with Secrets: read and write.
+          GH_TOKEN: ${{ secrets.META_TOKEN_RENEWAL_PAT }}
+        run: node automation/meta-token-renewal.mjs instagram
+
+      - name: Threads token
+        id: threads
+        continue-on-error: true
+        env:
+          META_TOKEN_ERROR_FILE: ${{ runner.temp }}/meta-token-errors.md
+          META_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.META_TOKEN_RENEWAL_PAT }}
+        run: node automation/meta-token-renewal.mjs threads
+
+      - name: Raise an issue if a token needs attention
+        if: always() && (steps.instagram.outcome != 'success' || steps.threads.outcome != 'success')
+        env:
+          META_TOKEN_ERROR_FILE: ${{ runner.temp }}/meta-token-errors.md
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          TITLE="Meta token renewal needs attention"
+          {
+            echo "The daily Meta token check failed on $(date -u +%Y-%m-%d)."
+            echo
+            if [[ -s "$META_TOKEN_ERROR_FILE" ]]; then cat "$META_TOKEN_ERROR_FILE"; else echo "- A step failed before it could report why."; fi
+            echo
+            echo "Run: $RUN_URL"
+            echo
+            echo "What to do: docs/meta-token-renewal.md"
+          } > "$RUNNER_TEMP/issue.md"
+          EXISTING="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')"
+          if [[ -n "$EXISTING" ]]; then
+            gh issue comment "$EXISTING" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md"
+          fi
+          echo "::error::A Meta token needs attention; see the issue \"$TITLE\"."
+          exit 1
