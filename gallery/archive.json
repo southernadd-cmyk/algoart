@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-07",
+      "cover": "2026-12-07-G01-action-scribble-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Constructed Forms",
+        "Golden Trajectories",
+        "Connected Fields",
+        "Orbital Studies",
+        "Radiant Systems",
+        "Recursive Divisions",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-07/cover-e03c1ad8103e3ae518e1e40a53568f8bc7a4f57d4a2bb6d5783f68be9947de5f.jpg",
+      "mediaCoverBytes": 92330
+    },
+    {
       "date": "2026-12-06",
       "cover": "2026-12-06-G01-watercolor-spiral-landscape.jpg",
       "coverOrientation": "landscape",
