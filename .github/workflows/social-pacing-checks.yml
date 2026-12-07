@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
     paths:
+      - '.github/workflows/meta-token-renewal.yml'
+      - 'automation/meta-token-renewal.mjs'
+      - 'tests/meta-token-renewal.test.mjs'
       - '.github/workflows/social-pacing-checks.yml'
       - '.github/workflows/social-live.yml'
       - '.github/workflows/portrait-live.yml'
@@ -24,6 +27,9 @@ on:
       - 'tests/social-publish-policy.test.mjs'
   pull_request:
     paths:
+      - '.github/workflows/meta-token-renewal.yml'
+      - 'automation/meta-token-renewal.mjs'
+      - 'tests/meta-token-renewal.test.mjs'
       - '.github/workflows/social-pacing-checks.yml'
       - '.github/workflows/social-live.yml'
       - '.github/workflows/watercolour-live.yml'
@@ -52,7 +58,8 @@ jobs:
             tests/social-caption-limits.test.mjs \
             tests/social-publish-policy.test.mjs \
             tests/portrait-captions.test.mjs \
-            tests/threads-publish-safety.test.mjs
+            tests/threads-publish-safety.test.mjs \
+            tests/meta-token-renewal.test.mjs
       - name: Verify real frozen V10 publishing queues and release assets (read-only)
         env:
           GH_TOKEN: ${{ github.token }}
