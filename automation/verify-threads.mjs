@@ -1,5 +1,8 @@
 const token = process.env.THREADS_ACCESS_TOKEN;
 const expected = (process.env.EXPECTED_THREADS_USERNAME || 'artalgorithm').replace(/^@/, '');
+// publish-threads.mjs posts as THREADS_USER_ID when it is set, so the token
+// must belong to that same app-scoped user, not merely the right username.
+const expectedUserId = String(process.env.THREADS_USER_ID || '').trim();
 
 if (!token) {
   throw new Error('THREADS_ACCESS_TOKEN is not available to this workflow.');
@@ -35,6 +38,16 @@ if (String(data.username).toLowerCase() !== expected.toLowerCase()) {
   );
 }
 
+if (expectedUserId && String(data.id) !== expectedUserId) {
+  throw new Error(
+    'Token belongs to app-scoped user ' + data.id +
+    ' but THREADS_USER_ID secret contains ' + expectedUserId + '.'
+  );
+}
+
 console.log('Threads token verified successfully.');
+if (!expectedUserId) {
+  console.log('THREADS_USER_ID is not set; publishing will post as /me.');
+}
 console.log('Authorized account: @' + data.username);
 console.log('App-scoped user ID: ' + data.id);
