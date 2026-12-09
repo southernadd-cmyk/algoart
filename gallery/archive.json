@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-09",
+      "cover": "2026-12-09-G01-oil-geometric-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Connected Fields",
+        "Automatic Marks",
+        "Orbital Studies",
+        "Growth Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-09/cover-a7bc461e538f33cf382be2830377276d98e70f846cf843fd0316bfb146ecc0be.jpg",
+      "mediaCoverBytes": 95551
+    },
+    {
       "date": "2026-12-08",
       "cover": "2026-12-08-G01-oil-field-landscape.jpg",
       "coverOrientation": "landscape",
