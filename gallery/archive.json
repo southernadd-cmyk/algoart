@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-11",
+      "cover": "2026-12-11-G01-oil-rects-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Radiant Systems",
+        "Connected Fields",
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-11/cover-088e116aa8b2df61990e985dbe221c8cb1e3d2c6422b615b9b38144d1d6e63b2.jpg",
+      "mediaCoverBytes": 112075
+    },
+    {
       "date": "2026-12-10",
       "cover": "2026-12-10-G01-watercolor-spiral-landscape.jpg",
       "coverOrientation": "landscape",
