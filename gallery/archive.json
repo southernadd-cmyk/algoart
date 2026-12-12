@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-12",
+      "cover": "2026-12-12-G01-marker-rects-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Recursive Divisions",
+        "Growth Systems",
+        "Constructed Forms",
+        "Orbital Studies",
+        "Radiant Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-12/cover-31629b72a10d5a3b49b071765dad2a62619c2073fad64f0b47b1623417103605.jpg",
+      "mediaCoverBytes": 113654
+    },
+    {
       "date": "2026-12-11",
       "cover": "2026-12-11-G01-oil-rects-landscape.jpg",
       "coverOrientation": "landscape",
