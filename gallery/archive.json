@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-13",
+      "cover": "2026-12-13-G01-marker-burst-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Radiant Systems",
+        "Automatic Marks",
+        "Recursive Divisions",
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Orbital Studies",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-13/cover-dee6073863c0f3e9ac9a44c7f598e1ac5983cd1b11b4fc9ad43a2b622d43ffb5.jpg",
+      "mediaCoverBytes": 91445
+    },
+    {
       "date": "2026-12-12",
       "cover": "2026-12-12-G01-marker-rects-landscape.jpg",
       "coverOrientation": "landscape",
