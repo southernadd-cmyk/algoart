@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-14",
+      "cover": "2026-12-14-G01-watercolor-network-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Connected Fields",
+        "Growth Systems",
+        "Radiant Systems",
+        "Constructed Forms",
+        "Golden Trajectories",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-14/cover-577bbdb081e4949b6a4459aaf65f6323f19ffdbe38aaf81c7f06f5131ffd5711.jpg",
+      "mediaCoverBytes": 83187
+    },
+    {
       "date": "2026-12-13",
       "cover": "2026-12-13-G01-marker-burst-landscape.jpg",
       "coverOrientation": "landscape",
