@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-15",
+      "cover": "2026-12-15-G01-watercolour-field-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Orbital Studies",
+        "Growth Systems",
+        "Recursive Divisions",
+        "Radiant Systems",
+        "Connected Fields",
+        "Automatic Marks",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-15/cover-b2ea0a9d9b1ecb4665fd003780f487f2729bdf840bf4a576d2e65f6e5a8d4146.jpg",
+      "mediaCoverBytes": 120538
+    },
+    {
       "date": "2026-12-14",
       "cover": "2026-12-14-G01-watercolor-network-portrait.jpg",
       "coverOrientation": "portrait",
