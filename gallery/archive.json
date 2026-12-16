@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-16",
+      "cover": "2026-12-16-G01-watercolor-burst-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Radiant Systems",
+        "Automatic Marks",
+        "Recursive Divisions",
+        "Constructed Forms",
+        "Growth Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-16/cover-f2301948672d1297207aa168d2b026b2adaade1173e32c12e97fde333f8abeae.jpg",
+      "mediaCoverBytes": 104704
+    },
+    {
       "date": "2026-12-15",
       "cover": "2026-12-15-G01-watercolour-field-portrait.jpg",
       "coverOrientation": "portrait",
