@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-17",
+      "cover": "2026-12-17-G01-watercolor-rects-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Recursive Divisions",
+        "Orbital Studies",
+        "Growth Systems",
+        "Golden Trajectories",
+        "Automatic Marks",
+        "Connected Fields",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-17/cover-dd2ea100f1d5755f6bc3498b1c9599eb7c431863f91c9c0f927ce7dff033a175.jpg",
+      "mediaCoverBytes": 96947
+    },
+    {
       "date": "2026-12-16",
       "cover": "2026-12-16-G01-watercolor-burst-portrait.jpg",
       "coverOrientation": "portrait",
