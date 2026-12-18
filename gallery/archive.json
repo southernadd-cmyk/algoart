@@ -2,6 +2,24 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-18",
+      "cover": "2026-12-18-G01-action-burst-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Automatic Marks",
+        "Connected Fields",
+        "Orbital Studies",
+        "Recursive Divisions",
+        "Radiant Systems",
+        "Golden Trajectories",
+        "Growth Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-18/cover-790d5264d0c74bd1dd986835233faedfb6441e43885e50bdfd22e34ae789dd95.jpg",
+      "mediaCoverBytes": 104729
+    },
+    {
       "date": "2026-12-17",
       "cover": "2026-12-17-G01-watercolor-rects-landscape.jpg",
       "coverOrientation": "landscape",
