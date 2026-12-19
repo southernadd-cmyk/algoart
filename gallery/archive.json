@@ -2,6 +2,21 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-19",
+      "cover": "2026-12-19-G01-oil-field-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Constructed Forms",
+        "Growth Systems",
+        "Golden Trajectories",
+        "Automatic Marks",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-19/cover-13855d9fdab1781853002abee53ddf3c6a83639503e2a02e26894b330fcaaefe.jpg",
+      "mediaCoverBytes": 73941
+    },
+    {
       "date": "2026-12-18",
       "cover": "2026-12-18-G01-action-burst-portrait.jpg",
       "coverOrientation": "portrait",
