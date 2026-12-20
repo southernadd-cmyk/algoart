@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-20",
+      "cover": "2026-12-20-G01-action-organic-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Connected Fields",
+        "Growth Systems",
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Radiant Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/cover-0fde691d4a4838a1c6f16a615f33ec94af3b9f7915665e7b9fa0393ed84f7a39.jpg",
+      "mediaCoverBytes": 96178
+    },
+    {
       "date": "2026-12-19",
       "cover": "2026-12-19-G01-oil-field-landscape.jpg",
       "coverOrientation": "landscape",

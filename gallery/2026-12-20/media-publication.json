@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 2,
+  "published": true,
+  "stageOnly": false,
+  "pagesFallback": false,
+  "bucket": "proportion-piece-media-test",
+  "workerBase": "https://proportion-piece-media.mr-adam-clement.workers.dev",
+  "date": "2026-12-20",
+  "count": 14,
+  "mediaAssets": [
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G01",
+      "originalImageFile": "2026-12-20-G01-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G01-action-organic-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G01/original-a6937ba33d4ba7ef65add7f0a69a896e515627f3f3d4459c2d9aa14069b3fe86.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G01/original-a6937ba33d4ba7ef65add7f0a69a896e515627f3f3d4459c2d9aa14069b3fe86.jpg",
+      "sha256": "a6937ba33d4ba7ef65add7f0a69a896e515627f3f3d4459c2d9aa14069b3fe86",
+      "bytes": 408894,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G01",
+      "originalImageFile": "2026-12-20-G01-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G01-action-organic-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G01/desktop-45590b4dcd53c8f369cafe2bea262db8a56573cb962d694c050cdeaaa7829581.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G01/desktop-45590b4dcd53c8f369cafe2bea262db8a56573cb962d694c050cdeaaa7829581.webp",
+      "sha256": "45590b4dcd53c8f369cafe2bea262db8a56573cb962d694c050cdeaaa7829581",
+      "bytes": 141648,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G01",
+      "originalImageFile": "2026-12-20-G01-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G01-action-organic-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G01/mobile-0492281a7f543785b86091bfa1aaae6410021a394af66c68e2218a516deec6d2.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G01/mobile-0492281a7f543785b86091bfa1aaae6410021a394af66c68e2218a516deec6d2.webp",
+      "sha256": "0492281a7f543785b86091bfa1aaae6410021a394af66c68e2218a516deec6d2",
+      "bytes": 55268,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G02",
+      "originalImageFile": "2026-12-20-G02-action-spiral-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G02-action-spiral-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G02/original-2d5bbf152a4454d8ec6d5e34551ee8bc8a954947257103c6d41661286322f338.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G02/original-2d5bbf152a4454d8ec6d5e34551ee8bc8a954947257103c6d41661286322f338.jpg",
+      "sha256": "2d5bbf152a4454d8ec6d5e34551ee8bc8a954947257103c6d41661286322f338",
+      "bytes": 343852,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G02",
+      "originalImageFile": "2026-12-20-G02-action-spiral-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G02-action-spiral-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G02/desktop-5cb83d1f7d449458e647b9f6aa493c802f38887f217c300de3d7b4b95db7a981.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G02/desktop-5cb83d1f7d449458e647b9f6aa493c802f38887f217c300de3d7b4b95db7a981.webp",
+      "sha256": "5cb83d1f7d449458e647b9f6aa493c802f38887f217c300de3d7b4b95db7a981",
+      "bytes": 109610,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G02",
+      "originalImageFile": "2026-12-20-G02-action-spiral-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G02-action-spiral-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G02/mobile-753f5dd9267d82f83651c8877a55a8265d6be3d379ea36a7256994d157895154.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G02/mobile-753f5dd9267d82f83651c8877a55a8265d6be3d379ea36a7256994d157895154.webp",
+      "sha256": "753f5dd9267d82f83651c8877a55a8265d6be3d379ea36a7256994d157895154",
+      "bytes": 44884,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G03",
+      "originalImageFile": "2026-12-20-G03-oil-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G03-oil-burst-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G03/original-801b38fa02d198be04eb0a5d25d7fb6512b0d38640c25e61a97887be0ce5b722.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G03/original-801b38fa02d198be04eb0a5d25d7fb6512b0d38640c25e61a97887be0ce5b722.jpg",
+      "sha256": "801b38fa02d198be04eb0a5d25d7fb6512b0d38640c25e61a97887be0ce5b722",
+      "bytes": 247018,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G03",
+      "originalImageFile": "2026-12-20-G03-oil-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G03-oil-burst-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G03/desktop-bea9f2c8a29a1cc2cf5866c3a675872236f2ba6cf153cfd612b2e015c894a86f.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G03/desktop-bea9f2c8a29a1cc2cf5866c3a675872236f2ba6cf153cfd612b2e015c894a86f.webp",
+      "sha256": "bea9f2c8a29a1cc2cf5866c3a675872236f2ba6cf153cfd612b2e015c894a86f",
+      "bytes": 58020,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G03",
+      "originalImageFile": "2026-12-20-G03-oil-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G03-oil-burst-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G03/mobile-b92b3dbf9ee3624a0c9fab3deb120277741dc3ca21b49821e8225a30380492c7.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G03/mobile-b92b3dbf9ee3624a0c9fab3deb120277741dc3ca21b49821e8225a30380492c7.webp",
+      "sha256": "b92b3dbf9ee3624a0c9fab3deb120277741dc3ca21b49821e8225a30380492c7",
+      "bytes": 23888,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G04",
+      "originalImageFile": "2026-12-20-G04-oil-field-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G04-oil-field-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G04/original-e8cffa0cf50f9a0ade7d1728bcdb80224e173559139e50bbd6956a43b0d31cb7.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G04/original-e8cffa0cf50f9a0ade7d1728bcdb80224e173559139e50bbd6956a43b0d31cb7.jpg",
+      "sha256": "e8cffa0cf50f9a0ade7d1728bcdb80224e173559139e50bbd6956a43b0d31cb7",
+      "bytes": 131999,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G04",
+      "originalImageFile": "2026-12-20-G04-oil-field-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G04-oil-field-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G04/desktop-d75ccca8f364fd0e2c0b07bc910605ec5f745f482dc074f53e9ca7a432d39c04.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G04/desktop-d75ccca8f364fd0e2c0b07bc910605ec5f745f482dc074f53e9ca7a432d39c04.webp",
+      "sha256": "d75ccca8f364fd0e2c0b07bc910605ec5f745f482dc074f53e9ca7a432d39c04",
+      "bytes": 18006,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G04",
+      "originalImageFile": "2026-12-20-G04-oil-field-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G04-oil-field-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G04/mobile-845f7d1d2ee4438152ae3f0f500ee005cee026efcb0289b72c5879854587c084.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G04/mobile-845f7d1d2ee4438152ae3f0f500ee005cee026efcb0289b72c5879854587c084.webp",
+      "sha256": "845f7d1d2ee4438152ae3f0f500ee005cee026efcb0289b72c5879854587c084",
+      "bytes": 6956,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G05",
+      "originalImageFile": "2026-12-20-G05-watercolour-geometric-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G05-watercolour-geometric-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G05/original-a7e1ca6695191ebdd3de6428612350cb965fb18c938033af5d38dbffcaaf376b.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G05/original-a7e1ca6695191ebdd3de6428612350cb965fb18c938033af5d38dbffcaaf376b.jpg",
+      "sha256": "a7e1ca6695191ebdd3de6428612350cb965fb18c938033af5d38dbffcaaf376b",
+      "bytes": 130869,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G05",
+      "originalImageFile": "2026-12-20-G05-watercolour-geometric-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G05-watercolour-geometric-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G05/desktop-4ba99372c85c2711e98d04d55830a9e8a029d5af65268b357e59c879114c12cf.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G05/desktop-4ba99372c85c2711e98d04d55830a9e8a029d5af65268b357e59c879114c12cf.webp",
+      "sha256": "4ba99372c85c2711e98d04d55830a9e8a029d5af65268b357e59c879114c12cf",
+      "bytes": 17210,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G05",
+      "originalImageFile": "2026-12-20-G05-watercolour-geometric-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G05-watercolour-geometric-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G05/mobile-e5733d5d13726a89de5234fe743f4b12316ef2f530f5b228cce29f501c3d5a21.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G05/mobile-e5733d5d13726a89de5234fe743f4b12316ef2f530f5b228cce29f501c3d5a21.webp",
+      "sha256": "e5733d5d13726a89de5234fe743f4b12316ef2f530f5b228cce29f501c3d5a21",
+      "bytes": 7238,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G06",
+      "originalImageFile": "2026-12-20-G06-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G06-watercolour-network-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G06/original-39560d509af6726296f5cef67a7b58670753cec8001f7f78e90f8cb46c0e6b6b.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G06/original-39560d509af6726296f5cef67a7b58670753cec8001f7f78e90f8cb46c0e6b6b.jpg",
+      "sha256": "39560d509af6726296f5cef67a7b58670753cec8001f7f78e90f8cb46c0e6b6b",
+      "bytes": 142310,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G06",
+      "originalImageFile": "2026-12-20-G06-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G06-watercolour-network-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G06/desktop-e618d3358408df1f586deaf46e48a3c906c4c053ba0f4fb9f948535a95de712b.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G06/desktop-e618d3358408df1f586deaf46e48a3c906c4c053ba0f4fb9f948535a95de712b.webp",
+      "sha256": "e618d3358408df1f586deaf46e48a3c906c4c053ba0f4fb9f948535a95de712b",
+      "bytes": 20032,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G06",
+      "originalImageFile": "2026-12-20-G06-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G06-watercolour-network-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G06/mobile-a95b55995fdb5b0bb5aec7380dc47f81134f5cb56cc5a77d4d5175e4deb3c028.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G06/mobile-a95b55995fdb5b0bb5aec7380dc47f81134f5cb56cc5a77d4d5175e4deb3c028.webp",
+      "sha256": "a95b55995fdb5b0bb5aec7380dc47f81134f5cb56cc5a77d4d5175e4deb3c028",
+      "bytes": 7962,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G07",
+      "originalImageFile": "2026-12-20-G07-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G07-watercolour-network-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G07/original-765ea2eee89c533cadabcf271b18691efbe35a67e82bb7ec5ad9d8e78d990c9c.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G07/original-765ea2eee89c533cadabcf271b18691efbe35a67e82bb7ec5ad9d8e78d990c9c.jpg",
+      "sha256": "765ea2eee89c533cadabcf271b18691efbe35a67e82bb7ec5ad9d8e78d990c9c",
+      "bytes": 118175,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G07",
+      "originalImageFile": "2026-12-20-G07-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G07-watercolour-network-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G07/desktop-36050fdebe0a9f2651ca83909759dc628d528898ba7d8539f09a130c6b70d8f2.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G07/desktop-36050fdebe0a9f2651ca83909759dc628d528898ba7d8539f09a130c6b70d8f2.webp",
+      "sha256": "36050fdebe0a9f2651ca83909759dc628d528898ba7d8539f09a130c6b70d8f2",
+      "bytes": 13440,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G07",
+      "originalImageFile": "2026-12-20-G07-watercolour-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G07-watercolour-network-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G07/mobile-1c0c092f72c5b7b252a144af32a03f1e0d4e747133f32976bdadf89368e189b5.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G07/mobile-1c0c092f72c5b7b252a144af32a03f1e0d4e747133f32976bdadf89368e189b5.webp",
+      "sha256": "1c0c092f72c5b7b252a144af32a03f1e0d4e747133f32976bdadf89368e189b5",
+      "bytes": 5392,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G08",
+      "originalImageFile": "2026-12-20-G08-watercolor-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G08-watercolor-burst-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G08/original-0e6b87582e00eb5ee879d013f9539cbe9c748badc5a652ab7e06f9861664517c.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G08/original-0e6b87582e00eb5ee879d013f9539cbe9c748badc5a652ab7e06f9861664517c.jpg",
+      "sha256": "0e6b87582e00eb5ee879d013f9539cbe9c748badc5a652ab7e06f9861664517c",
+      "bytes": 298599,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G08",
+      "originalImageFile": "2026-12-20-G08-watercolor-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G08-watercolor-burst-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G08/desktop-206931c40cb9573cfb41fcf075a63d24acb934708792698cf3d6d3e872fb580f.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G08/desktop-206931c40cb9573cfb41fcf075a63d24acb934708792698cf3d6d3e872fb580f.webp",
+      "sha256": "206931c40cb9573cfb41fcf075a63d24acb934708792698cf3d6d3e872fb580f",
+      "bytes": 93746,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G08",
+      "originalImageFile": "2026-12-20-G08-watercolor-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G08-watercolor-burst-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G08/mobile-3ef2ad403686aa8dba8be107245ba5374b9e53752a372ac501b0260ddcdf207b.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G08/mobile-3ef2ad403686aa8dba8be107245ba5374b9e53752a372ac501b0260ddcdf207b.webp",
+      "sha256": "3ef2ad403686aa8dba8be107245ba5374b9e53752a372ac501b0260ddcdf207b",
+      "bytes": 37086,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G09",
+      "originalImageFile": "2026-12-20-G09-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G09-action-organic-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G09/original-73a4a63df5f607ac0b7156165210bcf5d9cfc6e5fd91243648b3290d298b9367.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G09/original-73a4a63df5f607ac0b7156165210bcf5d9cfc6e5fd91243648b3290d298b9367.jpg",
+      "sha256": "73a4a63df5f607ac0b7156165210bcf5d9cfc6e5fd91243648b3290d298b9367",
+      "bytes": 274490,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G09",
+      "originalImageFile": "2026-12-20-G09-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G09-action-organic-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G09/desktop-8f7649bdb53a46497273a473c3fa682b1f85ea32d5ef8e76767c437de4bf1820.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G09/desktop-8f7649bdb53a46497273a473c3fa682b1f85ea32d5ef8e76767c437de4bf1820.webp",
+      "sha256": "8f7649bdb53a46497273a473c3fa682b1f85ea32d5ef8e76767c437de4bf1820",
+      "bytes": 91998,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G09",
+      "originalImageFile": "2026-12-20-G09-action-organic-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G09-action-organic-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G09/mobile-56bf12620a872364b6c9f04acc13dbf6c399dcf9df3f4a9c437b90248b1fd257.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G09/mobile-56bf12620a872364b6c9f04acc13dbf6c399dcf9df3f4a9c437b90248b1fd257.webp",
+      "sha256": "56bf12620a872364b6c9f04acc13dbf6c399dcf9df3f4a9c437b90248b1fd257",
+      "bytes": 36998,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G10",
+      "originalImageFile": "2026-12-20-G10-action-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G10-action-network-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G10/original-b6ac3974d9319eaa8a1cba7018e01a5843d92c15adbe5efe94a4052dfe60d979.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G10/original-b6ac3974d9319eaa8a1cba7018e01a5843d92c15adbe5efe94a4052dfe60d979.jpg",
+      "sha256": "b6ac3974d9319eaa8a1cba7018e01a5843d92c15adbe5efe94a4052dfe60d979",
+      "bytes": 300868,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G10",
+      "originalImageFile": "2026-12-20-G10-action-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G10-action-network-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G10/desktop-090e2853ecf97f6d6a24c48459908cdb65f08c9a7e53407868f8967e1595c568.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G10/desktop-090e2853ecf97f6d6a24c48459908cdb65f08c9a7e53407868f8967e1595c568.webp",
+      "sha256": "090e2853ecf97f6d6a24c48459908cdb65f08c9a7e53407868f8967e1595c568",
+      "bytes": 101680,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G10",
+      "originalImageFile": "2026-12-20-G10-action-network-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G10-action-network-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G10/mobile-901f2eb804f13985829457a10e0afe2aabca34fb675bde7ad7d8deb8211db987.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G10/mobile-901f2eb804f13985829457a10e0afe2aabca34fb675bde7ad7d8deb8211db987.webp",
+      "sha256": "901f2eb804f13985829457a10e0afe2aabca34fb675bde7ad7d8deb8211db987",
+      "bytes": 40156,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G11",
+      "originalImageFile": "2026-12-20-G11-watercolour-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G11-watercolour-burst-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G11/original-6a150ba9ba8e482e075774200b774e4ebb4ffcbc21f4986fa62dfa3465c715f8.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G11/original-6a150ba9ba8e482e075774200b774e4ebb4ffcbc21f4986fa62dfa3465c715f8.jpg",
+      "sha256": "6a150ba9ba8e482e075774200b774e4ebb4ffcbc21f4986fa62dfa3465c715f8",
+      "bytes": 166280,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G11",
+      "originalImageFile": "2026-12-20-G11-watercolour-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G11-watercolour-burst-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G11/desktop-f1e26f197201693baaeb1b163dacf70c1e1e520911a2a94f6aeb75f4f0b4cb99.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G11/desktop-f1e26f197201693baaeb1b163dacf70c1e1e520911a2a94f6aeb75f4f0b4cb99.webp",
+      "sha256": "f1e26f197201693baaeb1b163dacf70c1e1e520911a2a94f6aeb75f4f0b4cb99",
+      "bytes": 28396,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G11",
+      "originalImageFile": "2026-12-20-G11-watercolour-burst-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G11-watercolour-burst-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G11/mobile-0452378615a6baaec664700785e173c37b6a0ac402c0a8f140d070d0f002098f.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G11/mobile-0452378615a6baaec664700785e173c37b6a0ac402c0a8f140d070d0f002098f.webp",
+      "sha256": "0452378615a6baaec664700785e173c37b6a0ac402c0a8f140d070d0f002098f",
+      "bytes": 11810,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-G12",
+      "originalImageFile": "2026-12-20-G12-marker-organic-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-G12-marker-organic-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-G12/original-b56983c3c4cb333fb4664bbf47eb2d2fb3e090a834115f3ba6f94a936d16cf2f.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G12/original-b56983c3c4cb333fb4664bbf47eb2d2fb3e090a834115f3ba6f94a936d16cf2f.jpg",
+      "sha256": "b56983c3c4cb333fb4664bbf47eb2d2fb3e090a834115f3ba6f94a936d16cf2f",
+      "bytes": 53166,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-G12",
+      "originalImageFile": "2026-12-20-G12-marker-organic-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G12-marker-organic-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-G12/desktop-2fc5266c648fee4069dde41c4efc1602b12c37c84ca3b699d074f90aeb0fef8e.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G12/desktop-2fc5266c648fee4069dde41c4efc1602b12c37c84ca3b699d074f90aeb0fef8e.webp",
+      "sha256": "2fc5266c648fee4069dde41c4efc1602b12c37c84ca3b699d074f90aeb0fef8e",
+      "bytes": 13018,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-G12",
+      "originalImageFile": "2026-12-20-G12-marker-organic-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-G12-marker-organic-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-G12/mobile-73858ff9f7caa46f90dfec684fd7ccc80e18bc374acf79510ad208fba03afd72.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-G12/mobile-73858ff9f7caa46f90dfec684fd7ccc80e18bc374acf79510ad208fba03afd72.webp",
+      "sha256": "73858ff9f7caa46f90dfec684fd7ccc80e18bc374acf79510ad208fba03afd72",
+      "bytes": 6368,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-C01",
+      "originalImageFile": "2026-12-20-C01-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-C01-portrait.jpg",
+      "key": "editions/2026-12-20/2026-12-20-C01/original-2cbd9b246468e9264cda1d5626d9bd32ee8cda669f39e57721055b414e343b98.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C01/original-2cbd9b246468e9264cda1d5626d9bd32ee8cda669f39e57721055b414e343b98.jpg",
+      "sha256": "2cbd9b246468e9264cda1d5626d9bd32ee8cda669f39e57721055b414e343b98",
+      "bytes": 188768,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-C01",
+      "originalImageFile": "2026-12-20-C01-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-C01-portrait-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-C01/desktop-afd4511ae034c243632ae2e67fdd55fb8ad933bb585628c2ae424fa9c7786057.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C01/desktop-afd4511ae034c243632ae2e67fdd55fb8ad933bb585628c2ae424fa9c7786057.webp",
+      "sha256": "afd4511ae034c243632ae2e67fdd55fb8ad933bb585628c2ae424fa9c7786057",
+      "bytes": 94940,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-C01",
+      "originalImageFile": "2026-12-20-C01-portrait.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-C01-portrait-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-C01/mobile-051b064f1e912796cd65a85175e0c87774bb96274841ae5a140a36b3205bd1bf.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C01/mobile-051b064f1e912796cd65a85175e0c87774bb96274841ae5a140a36b3205bd1bf.webp",
+      "sha256": "051b064f1e912796cd65a85175e0c87774bb96274841ae5a140a36b3205bd1bf",
+      "bytes": 37568,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "original",
+      "artworkId": "2026-12-20-C02",
+      "originalImageFile": "2026-12-20-C02-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/2026-12-20-C02-landscape.jpg",
+      "key": "editions/2026-12-20/2026-12-20-C02/original-b4bdfeecb9c80c10b334e5c8464eecea6f5d107b7b88c5412230f9ee085c625f.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C02/original-b4bdfeecb9c80c10b334e5c8464eecea6f5d107b7b88c5412230f9ee085c625f.jpg",
+      "sha256": "b4bdfeecb9c80c10b334e5c8464eecea6f5d107b7b88c5412230f9ee085c625f",
+      "bytes": 108083,
+      "contentType": "image/jpeg"
+    },
+    {
+      "role": "desktop",
+      "artworkId": "2026-12-20-C02",
+      "originalImageFile": "2026-12-20-C02-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-C02-landscape-1100.webp",
+      "key": "editions/2026-12-20/2026-12-20-C02/desktop-9d02d01d45161253fd8cffb984437911b1dbc9e0361f761cedc1aae39483f3d9.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C02/desktop-9d02d01d45161253fd8cffb984437911b1dbc9e0361f761cedc1aae39483f3d9.webp",
+      "sha256": "9d02d01d45161253fd8cffb984437911b1dbc9e0361f761cedc1aae39483f3d9",
+      "bytes": 50432,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "mobile",
+      "artworkId": "2026-12-20-C02",
+      "originalImageFile": "2026-12-20-C02-landscape.jpg",
+      "sourcePath": "gallery/2026-12-20/3d/2026-12-20-C02-landscape-640.webp",
+      "key": "editions/2026-12-20/2026-12-20-C02/mobile-bdc5dc4315cf963c008dfaa02c2dce21164d2ad69e448a6b69a6133d55e6033f.webp",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/2026-12-20-C02/mobile-bdc5dc4315cf963c008dfaa02c2dce21164d2ad69e448a6b69a6133d55e6033f.webp",
+      "sha256": "bdc5dc4315cf963c008dfaa02c2dce21164d2ad69e448a6b69a6133d55e6033f",
+      "bytes": 20918,
+      "contentType": "image/webp"
+    },
+    {
+      "role": "cover",
+      "artworkId": null,
+      "originalImageFile": null,
+      "sourcePath": "gallery/2026-12-20/archive-preview.jpg",
+      "key": "editions/2026-12-20/cover-0fde691d4a4838a1c6f16a615f33ec94af3b9f7915665e7b9fa0393ed84f7a39.jpg",
+      "url": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-20/cover-0fde691d4a4838a1c6f16a615f33ec94af3b9f7915665e7b9fa0393ed84f7a39.jpg",
+      "sha256": "0fde691d4a4838a1c6f16a615f33ec94af3b9f7915665e7b9fa0393ed84f7a39",
+      "bytes": 96178,
+      "contentType": "image/jpeg"
+    }
+  ],
+  "preservedShareUrls": [
+    {
+      "id": "2026-12-20-G01",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=ACL-20261220-01-08336&mode=network&el=44&den=57&cx=61&neg=30&phi=13&rec=6&spi=65&ga=38&nest=33&pen=broad&th=13&wob=58&od=6&op=77&pr=45&dry=32&curve=77&shape=61&overlap=36&rot=62&ln=1&ci=1&re=1&po=1&ar=1&pal=golden&cols=11&sat=57&bri=58&paper=%23f5f0e6&grain=25&material=action-v4&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "ACL-20261220-01-08336",
+      "imageFile": "2026-12-20-G01-action-organic-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G02",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=ACP-20261220-01-91718&mode=organic&fmt=portrait&el=53&den=57&cx=50&neg=36&phi=94&rec=7&spi=75&ga=90&nest=39&pen=fine&th=6&wob=31&od=5&op=76&pr=33&dry=35&curve=63&shape=55&overlap=45&rot=59&ln=1&ci=1&re=1&po=1&ar=1&pal=pastel&cols=2&sat=58&bri=72&paper=%23f5f0e6&grain=13&material=action-v4&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "ACP-20261220-01-91718",
+      "imageFile": "2026-12-20-G02-action-spiral-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-G03",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=OP-20261220-01-13992&mode=organic&fmt=portrait&el=58&den=63&cx=62&neg=18&phi=82&rec=8&spi=47&ga=52&nest=29&pen=scribble&th=5&wob=35&od=2&op=75&pr=50&dry=42&curve=42&shape=73&overlap=53&rot=87&ln=1&ci=1&re=1&po=1&ar=1&pal=neon&cols=12&sat=77&bri=70&paper=%23f5f0e6&grain=22&material=oil-v8&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "OP-20261220-01-13992",
+      "imageFile": "2026-12-20-G03-oil-burst-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-G04",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=OL-20261220-01-91650&mode=spiral&el=45&den=50&cx=68&neg=32&phi=96&rec=5&spi=48&ga=4&nest=57&pen=felt&th=8&wob=44&od=5&op=83&pr=53&dry=23&curve=41&shape=70&overlap=64&rot=91&ln=1&ci=1&re=1&po=1&ar=1&pal=primary&cols=3&sat=41&bri=73&paper=%23f5f0e6&grain=18&material=oil-v8&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "OL-20261220-01-91650",
+      "imageFile": "2026-12-20-G04-oil-field-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G05",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=CWP-20261220-01-70295&mode=geometric&fmt=portrait&el=30&den=48&cx=57&neg=43&phi=58&rec=5&spi=22&ga=79&nest=53&pen=fine&th=12&wob=22&od=4&op=72&pr=33&dry=16&curve=13&shape=52&overlap=41&rot=92&ln=1&ci=1&re=1&po=1&ar=1&pal=spectrum&cols=13&sat=85&bri=38&paper=%23f5f0e6&grain=28&material=watercolour-v2s&fit=0&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "CWP-20261220-01-70295",
+      "imageFile": "2026-12-20-G05-watercolour-geometric-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-G06",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=CWL-20261220-01-62453&mode=network&el=44&den=47&cx=64&neg=32&phi=37&rec=6&spi=50&ga=19&nest=44&pen=fine&th=8&wob=23&od=2&op=77&pr=44&dry=15&curve=29&shape=65&overlap=52&rot=69&ln=1&ci=1&re=1&po=1&ar=1&pal=earth&cols=2&sat=91&bri=48&paper=%23f5f0e6&grain=19&material=watercolour-v2s&fit=0&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "CWL-20261220-01-62453",
+      "imageFile": "2026-12-20-G06-watercolour-network-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G07",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=CWL-20261220-01-05601&mode=network&el=41&den=40&cx=74&neg=31&phi=13&rec=6&spi=47&ga=95&nest=38&pen=felt&th=9&wob=34&od=5&op=76&pr=59&dry=30&curve=32&shape=78&overlap=57&rot=86&ln=1&ci=1&re=1&po=1&ar=1&pal=golden&cols=14&sat=50&bri=73&paper=%23f5f0e6&grain=21&material=watercolour-v2s&fit=0&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "CWL-20261220-01-05601",
+      "imageFile": "2026-12-20-G07-watercolour-network-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G08",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=AWP-20261220-01-09785&mode=burst&fmt=portrait&el=59&den=58&cx=75&neg=16&phi=46&rec=8&spi=61&ga=76&nest=51&pen=paint&th=7&wob=30&od=5&op=68&pr=45&dry=37&curve=37&shape=67&overlap=28&rot=75&ln=1&ci=1&re=1&po=1&ar=1&pal=spectrum&cols=10&sat=39&bri=73&paper=%23f5f0e6&grain=20&material=tissue-v8&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "AWP-20261220-01-09785",
+      "imageFile": "2026-12-20-G08-watercolor-burst-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-G09",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=ACL-20261220-01-98179&mode=network&el=49&den=61&cx=54&neg=38&phi=68&rec=6&spi=61&ga=36&nest=62&pen=scribble&th=7&wob=35&od=3&op=68&pr=53&dry=36&curve=94&shape=49&overlap=65&rot=100&ln=1&ci=1&re=1&po=1&ar=1&pal=golden&cols=1&sat=90&bri=59&paper=%23f5f0e6&grain=10&material=action-v4&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "ACL-20261220-01-98179",
+      "imageFile": "2026-12-20-G09-action-organic-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G10",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=ACL-20261220-01-38522&mode=network&el=43&den=57&cx=59&neg=16&phi=46&rec=8&spi=39&ga=82&nest=29&pen=fine&th=9&wob=54&od=5&op=85&pr=64&dry=31&curve=26&shape=80&overlap=41&rot=91&ln=1&ci=1&re=1&po=1&ar=1&pal=golden&cols=2&sat=56&bri=45&paper=%23f5f0e6&grain=15&material=action-v4&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "ACL-20261220-01-38522",
+      "imageFile": "2026-12-20-G10-action-network-landscape.jpg"
+    },
+    {
+      "id": "2026-12-20-G11",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=CWP-20261220-01-42544&mode=burst&fmt=portrait&el=55&den=50&cx=68&neg=27&phi=77&rec=8&spi=51&ga=52&nest=35&pen=felt&th=11&wob=51&od=3&op=79&pr=64&dry=19&curve=41&shape=72&overlap=54&rot=65&ln=1&ci=1&re=1&po=1&ar=1&pal=neon&cols=4&sat=97&bri=73&paper=%23f5f0e6&grain=12&material=watercolour-v2s&fit=0&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "CWP-20261220-01-42544",
+      "imageFile": "2026-12-20-G11-watercolour-burst-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-G12",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/?v=10&seed=AP-20261220-01-24251&mode=organic&fmt=portrait&el=48&den=58&cx=69&neg=21&phi=9&rec=5&spi=59&ga=7&nest=33&pen=dry&th=10&wob=30&od=5&op=70&pr=45&dry=12&curve=78&shape=61&overlap=38&rot=57&ln=1&ci=1&re=1&po=1&ar=1&pal=primary&cols=8&sat=88&bri=75&paper=%23f5f0e6&grain=20&sheet=phi",
+      "rendererVersion": 10,
+      "seed": "AP-20261220-01-24251",
+      "imageFile": "2026-12-20-G12-marker-organic-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-C01",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/confluence/?s=eyJ2IjoxLCJjb25mbHVlbmNlUmVuZGVyZXIiOjIsInNlZWQiOiJDRkwtMjAyNjEyMjAtMDEiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0IiwicGFwZXIiOiIjZjVmMGU2IiwiZ3JhaW4iOjExLCJlZGdlTWFyZ2luIjp0cnVlLCJzdHJlbmd0aCI6NzYsImNvbGxhYm9yYXRpb25QdWxsIjoxMDAsImxlYWRJbmRleCI6MCwidG90YWxUdXJucyI6MzQsImFydGlzdHMiOlt7InN5c3RlbSI6InNjcmliYmxlIiwicGFsZXR0ZSI6ImVhcnRoIiwibWF0ZXJpYWwiOiJtYXJrZXIiLCJzZXR0aW5ncyI6eyJlbGVtZW50cyI6NTMsImRlbnNpdHkiOjU1LCJjb21wbGV4aXR5Ijo1NCwibmVnYXRpdmVTcGFjZSI6NTAsInNlZWQiOiIiLCJwaGlTdHJlbmd0aCI6NjUsInJlY3Vyc2lvbiI6NCwic3BpcmFsSW5mbHVlbmNlIjo3MSwiZ29sZGVuQW5nbGUiOjcyLCJuZXN0aW5nIjozMiwiZml0IjpmYWxzZSwicGVuIjoic2NyaWJibGUiLCJ0aGlja25lc3MiOjYsIndvYmJsZSI6NDEsIm92ZXJkcmF3IjoyLCJvcGFjaXR5Ijo3NywicHJlc3N1cmUiOjM5LCJkcnluZXNzIjoxMCwiY3VydmVCaWFzIjo0OSwic2hhcGVBbW91bnQiOjYzLCJvdmVybGFwIjo1Niwicm90YXRpb24iOjgyLCJsaW5lcyI6dHJ1ZSwiY2lyY2xlcyI6dHJ1ZSwicmVjdGFuZ2xlcyI6dHJ1ZSwicG9seWdvbnMiOnRydWUsImFyY3MiOnRydWUsImNvbG91ckNvdW50Ijo4LCJzYXR1cmF0aW9uIjo3MywiYnJpZ2h0bmVzcyI6NTl9fSx7InN5c3RlbSI6ImJ1cnN0IiwicGFsZXR0ZSI6ImNteWsiLCJtYXRlcmlhbCI6Im9pbCIsInNldHRpbmdzIjp7ImVsZW1lbnRzIjozMiwiZGVuc2l0eSI6NTAsImNvbXBsZXhpdHkiOjY0LCJuZWdhdGl2ZVNwYWNlIjo0OCwic2VlZCI6IiIsInBoaVN0cmVuZ3RoIjo3OSwicmVjdXJzaW9uIjo0LCJzcGlyYWxJbmZsdWVuY2UiOjcxLCJnb2xkZW5BbmdsZSI6NzIsIm5lc3RpbmciOjMyLCJmaXQiOmZhbHNlLCJwZW4iOiJmaW5lIiwidGhpY2tuZXNzIjo4LCJ3b2JibGUiOjQ0LCJvdmVyZHJhdyI6Miwib3BhY2l0eSI6NzcsInByZXNzdXJlIjozOSwiZHJ5bmVzcyI6MTAsImN1cnZlQmlhcyI6NDksInNoYXBlQW1vdW50Ijo2Mywib3ZlcmxhcCI6NTYsInJvdGF0aW9uIjo4MiwibGluZXMiOnRydWUsImNpcmNsZXMiOnRydWUsInJlY3RhbmdsZXMiOnRydWUsInBvbHlnb25zIjp0cnVlLCJhcmNzIjp0cnVlLCJjb2xvdXJDb3VudCI6NSwic2F0dXJhdGlvbiI6NjIsImJyaWdodG5lc3MiOjU0fX0seyJzeXN0ZW0iOiJzcGlyYWwiLCJwYWxldHRlIjoiY29sZCIsIm1hdGVyaWFsIjoidGlzc3VlIiwic2V0dGluZ3MiOnsiZWxlbWVudHMiOjQ3LCJkZW5zaXR5Ijo2NSwiY29tcGxleGl0eSI6NjUsIm5lZ2F0aXZlU3BhY2UiOjU5LCJzZWVkIjoiIiwicGhpU3RyZW5ndGgiOjg5LCJyZWN1cnNpb24iOjQsInNwaXJhbEluZmx1ZW5jZSI6NzEsImdvbGRlbkFuZ2xlIjo2OCwibmVzdGluZyI6MzIsImZpdCI6ZmFsc2UsInBlbiI6ImZlbHQiLCJ0aGlja25lc3MiOjExLCJ3b2JibGUiOjM4LCJvdmVyZHJhdyI6Miwib3BhY2l0eSI6NzcsInByZXNzdXJlIjozOSwiZHJ5bmVzcyI6MTAsImN1cnZlQmlhcyI6NDksInNoYXBlQW1vdW50Ijo2Mywib3ZlcmxhcCI6NTYsInJvdGF0aW9uIjo4MiwibGluZXMiOnRydWUsImNpcmNsZXMiOnRydWUsInJlY3RhbmdsZXMiOnRydWUsInBvbHlnb25zIjp0cnVlLCJhcmNzIjp0cnVlLCJjb2xvdXJDb3VudCI6Nywic2F0dXJhdGlvbiI6NzYsImJyaWdodG5lc3MiOjQ2fX1dfQ",
+      "rendererVersion": 10,
+      "seed": "CFL-20261220-01",
+      "imageFile": "2026-12-20-C01-portrait.jpg"
+    },
+    {
+      "id": "2026-12-20-C02",
+      "shareUrl": "https://southernadd-cmyk.github.io/algoart/confluence/?s=eyJ2IjoxLCJjb25mbHVlbmNlUmVuZGVyZXIiOjIsInNlZWQiOiJDRkwtMjAyNjEyMjAtMDIiLCJvcmllbnRhdGlvbiI6ImxhbmRzY2FwZSIsInBhcGVyIjoiI2Y1ZjBlNiIsImdyYWluIjoxMSwiZWRnZU1hcmdpbiI6dHJ1ZSwic3RyZW5ndGgiOjc2LCJjb2xsYWJvcmF0aW9uUHVsbCI6MTAwLCJsZWFkSW5kZXgiOjAsInRvdGFsVHVybnMiOjM0LCJhcnRpc3RzIjpbeyJzeXN0ZW0iOiJvcmdhbmljIiwicGFsZXR0ZSI6Im1hcmtlciIsIm1hdGVyaWFsIjoidGlzc3VlIiwic2V0dGluZ3MiOnsiZWxlbWVudHMiOjM4LCJkZW5zaXR5Ijo1MiwiY29tcGxleGl0eSI6NDIsIm5lZ2F0aXZlU3BhY2UiOjQwLCJzZWVkIjoiIiwicGhpU3RyZW5ndGgiOjcxLCJyZWN1cnNpb24iOjQsInNwaXJhbEluZmx1ZW5jZSI6NzEsImdvbGRlbkFuZ2xlIjo4MCwibmVzdGluZyI6MzIsImZpdCI6ZmFsc2UsInBlbiI6ImZlbHQiLCJ0aGlja25lc3MiOjEwLCJ3b2JibGUiOjM5LCJvdmVyZHJhdyI6Miwib3BhY2l0eSI6NzcsInByZXNzdXJlIjozOSwiZHJ5bmVzcyI6MTAsImN1cnZlQmlhcyI6NDksInNoYXBlQW1vdW50Ijo2Mywib3ZlcmxhcCI6NTYsInJvdGF0aW9uIjo4MiwibGluZXMiOnRydWUsImNpcmNsZXMiOnRydWUsInJlY3RhbmdsZXMiOnRydWUsInBvbHlnb25zIjp0cnVlLCJhcmNzIjp0cnVlLCJjb2xvdXJDb3VudCI6OSwic2F0dXJhdGlvbiI6NjcsImJyaWdodG5lc3MiOjUyfX0seyJzeXN0ZW0iOiJzY3JpYmJsZSIsInBhbGV0dGUiOiJ3YXJtIiwibWF0ZXJpYWwiOiJtYXJrZXIiLCJzZXR0aW5ncyI6eyJlbGVtZW50cyI6NTMsImRlbnNpdHkiOjQxLCJjb21wbGV4aXR5Ijo3MiwibmVnYXRpdmVTcGFjZSI6NTMsInNlZWQiOiIiLCJwaGlTdHJlbmd0aCI6NzIsInJlY3Vyc2lvbiI6NCwic3BpcmFsSW5mbHVlbmNlIjo3MSwiZ29sZGVuQW5nbGUiOjc5LCJuZXN0aW5nIjozMiwiZml0IjpmYWxzZSwicGVuIjoic2NyaWJibGUiLCJ0aGlja25lc3MiOjYsIndvYmJsZSI6NDIsIm92ZXJkcmF3IjoyLCJvcGFjaXR5Ijo3NywicHJlc3N1cmUiOjM5LCJkcnluZXNzIjoxMCwiY3VydmVCaWFzIjo0OSwic2hhcGVBbW91bnQiOjYzLCJvdmVybGFwIjo1Niwicm90YXRpb24iOjgyLCJsaW5lcyI6dHJ1ZSwiY2lyY2xlcyI6dHJ1ZSwicmVjdGFuZ2xlcyI6dHJ1ZSwicG9seWdvbnMiOnRydWUsImFyY3MiOnRydWUsImNvbG91ckNvdW50Ijo5LCJzYXR1cmF0aW9uIjo3NiwiYnJpZ2h0bmVzcyI6NjJ9fSx7InN5c3RlbSI6InJlY3RzIiwicGFsZXR0ZSI6Im5lb24iLCJtYXRlcmlhbCI6Im9pbCIsInNldHRpbmdzIjp7ImVsZW1lbnRzIjo1NCwiZGVuc2l0eSI6NDEsImNvbXBsZXhpdHkiOjcxLCJuZWdhdGl2ZVNwYWNlIjo0NCwic2VlZCI6IiIsInBoaVN0cmVuZ3RoIjo4NywicmVjdXJzaW9uIjo0LCJzcGlyYWxJbmZsdWVuY2UiOjcxLCJnb2xkZW5BbmdsZSI6OTgsIm5lc3RpbmciOjMyLCJmaXQiOmZhbHNlLCJwZW4iOiJmZWx0IiwidGhpY2tuZXNzIjo1LCJ3b2JibGUiOjIxLCJvdmVyZHJhdyI6Miwib3BhY2l0eSI6NzcsInByZXNzdXJlIjozOSwiZHJ5bmVzcyI6MTAsImN1cnZlQmlhcyI6NDksInNoYXBlQW1vdW50Ijo2Mywib3ZlcmxhcCI6NTYsInJvdGF0aW9uIjo4MiwibGluZXMiOnRydWUsImNpcmNsZXMiOnRydWUsInJlY3RhbmdsZXMiOnRydWUsInBvbHlnb25zIjp0cnVlLCJhcmNzIjp0cnVlLCJjb2xvdXJDb3VudCI6OCwic2F0dXJhdGlvbiI6NzgsImJyaWdodG5lc3MiOjQwfX1dfQ",
+      "rendererVersion": 10,
+      "seed": "CFL-20261220-02",
+      "imageFile": "2026-12-20-C02-landscape.jpg"
+    }
+  ]
+}
