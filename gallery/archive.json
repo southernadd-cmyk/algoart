@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-21",
+      "cover": "2026-12-21-G01-watercolor-spiral-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Golden Trajectories",
+        "Orbital Studies",
+        "Automatic Marks",
+        "Growth Systems",
+        "Radiant Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-21/cover-e8b2fb1cb501c7aad04d0cc5f85531aab88a7112a871281df68668c16223dc5f.jpg",
+      "mediaCoverBytes": 73834
+    },
+    {
       "date": "2026-12-20",
       "cover": "2026-12-20-G01-action-organic-landscape.jpg",
       "coverOrientation": "landscape",
