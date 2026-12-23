@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-23",
+      "cover": "2026-12-23-G01-marker-organic-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Recursive Divisions",
+        "Orbital Studies",
+        "Golden Trajectories",
+        "Connected Fields",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-23/cover-aff17972b0d8e656410bfc730b6b2664a6cdcd96b2cc8196b34ea78a83f6b7a3.jpg",
+      "mediaCoverBytes": 87547
+    },
+    {
       "date": "2026-12-22",
       "cover": "2026-12-22-G01-marker-spiral-portrait.jpg",
       "coverOrientation": "portrait",
