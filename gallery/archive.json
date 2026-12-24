@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-24",
+      "cover": "2026-12-24-G01-marker-scribble-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Automatic Marks",
+        "Connected Fields",
+        "Golden Trajectories",
+        "Growth Systems",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-24/cover-9a5a1d57c76d4934b7e1a25ee7115d3c2bc5743d9e0530d12192f4ad110c92d2.jpg",
+      "mediaCoverBytes": 88816
+    },
+    {
       "date": "2026-12-23",
       "cover": "2026-12-23-G01-marker-organic-landscape.jpg",
       "coverOrientation": "landscape",
