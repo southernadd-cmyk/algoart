@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-25",
+      "cover": "2026-12-25-G01-watercolour-rects-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Recursive Divisions",
+        "Automatic Marks",
+        "Golden Trajectories",
+        "Orbital Studies",
+        "Growth Systems",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-25/cover-4fd0b59c203d820d74a01b523579f72835d435892b2b0b521c43fc5747bf83c1.jpg",
+      "mediaCoverBytes": 78792
+    },
+    {
       "date": "2026-12-24",
       "cover": "2026-12-24-G01-marker-scribble-landscape.jpg",
       "coverOrientation": "landscape",
