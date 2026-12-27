@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-27",
+      "cover": "2026-12-27-G01-oil-spiral-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Orbital Studies",
+        "Automatic Marks",
+        "Recursive Divisions",
+        "Golden Trajectories",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-27/cover-711f29d26b0a2df2d3d2b92941efaa389b7d758efe2483b2f1e44c30f8e189e5.jpg",
+      "mediaCoverBytes": 94003
+    },
+    {
       "date": "2026-12-26",
       "cover": "2026-12-26-G01-action-rects-portrait.jpg",
       "coverOrientation": "portrait",
