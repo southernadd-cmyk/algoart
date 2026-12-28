@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-28",
+      "cover": "2026-12-28-G01-marker-scribble-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Automatic Marks",
+        "Connected Fields",
+        "Golden Trajectories",
+        "Constructed Forms",
+        "Growth Systems",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-28/cover-ac58775247aa8f088e1383122f6fefed2fe6f413a6344b6035f4fc3f4666f5db.jpg",
+      "mediaCoverBytes": 114242
+    },
+    {
       "date": "2026-12-27",
       "cover": "2026-12-27-G01-oil-spiral-portrait.jpg",
       "coverOrientation": "portrait",
