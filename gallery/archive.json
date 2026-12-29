@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-29",
+      "cover": "2026-12-29-G01-marker-burst-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Radiant Systems",
+        "Connected Fields",
+        "Growth Systems",
+        "Recursive Divisions",
+        "Constructed Forms",
+        "Golden Trajectories",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2026-12-29/cover-232c5248d2593fa98b7322122267d6d8ba6da3de56151d71825afd60b1dca49d.jpg",
+      "mediaCoverBytes": 104991
+    },
+    {
       "date": "2026-12-28",
       "cover": "2026-12-28-G01-marker-scribble-portrait.jpg",
       "coverOrientation": "portrait",
