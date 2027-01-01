@@ -2,6 +2,23 @@
   "version": 1,
   "days": [
     {
+      "date": "2027-01-01",
+      "cover": "2027-01-01-G01-watercolor-field-landscape.jpg",
+      "coverOrientation": "landscape",
+      "count": 14,
+      "series": [
+        "Orbital Studies",
+        "Recursive Divisions",
+        "Automatic Marks",
+        "Golden Trajectories",
+        "Radiant Systems",
+        "Constructed Forms",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2027-01-01/cover-0f78781c97a805cb47a66230b3b4fa48787c6fda88f9be20c123623b4d408855.jpg",
+      "mediaCoverBytes": 117250
+    },
+    {
       "date": "2026-12-31",
       "cover": "2026-12-31-G01-oil-burst-portrait.jpg",
       "coverOrientation": "portrait",
