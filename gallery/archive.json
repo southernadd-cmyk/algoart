@@ -2,6 +2,22 @@
   "version": 1,
   "days": [
     {
+      "date": "2027-01-02",
+      "cover": "2027-01-02-G01-marker-organic-portrait.jpg",
+      "coverOrientation": "portrait",
+      "count": 14,
+      "series": [
+        "Growth Systems",
+        "Golden Trajectories",
+        "Recursive Divisions",
+        "Constructed Forms",
+        "Automatic Marks",
+        "Confluence"
+      ],
+      "mediaCover": "https://proportion-piece-media.mr-adam-clement.workers.dev/editions/2027-01-02/cover-9924aed6b580b56d89a8db0932a137ce76f6e818ebf843eda6db29db456cee59.jpg",
+      "mediaCoverBytes": 88126
+    },
+    {
       "date": "2027-01-01",
       "cover": "2027-01-01-G01-watercolor-field-landscape.jpg",
       "coverOrientation": "landscape",
